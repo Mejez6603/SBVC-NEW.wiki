@@ -63,13 +63,12 @@ Back up your browser data before testing.
 
 ## Record your change
 
-Add an entry to [UPDATE_LOG.txt](https://github.com/Mejez6603/SBVC-NEW/blob/main/UPDATE_LOG.txt), **above** `HOW TO ADD A NEW ENTRY`, with a blank line between entries:
+Add a row to [UPDATE_LOG.xlsx](https://github.com/Mejez6603/SBVC-NEW/blob/main/UPDATE_LOG.xlsx) (Excel), on the **Update Log** sheet: Version, Date, Time, Type, What changed, Files and your name. Its **How to Add** sheet has the full steps.
 
-```
-YYYY-MM-DD  HH:mm  FIX  What changed, in plain words (files changed) (Your name)
-```
+- **One version per day of work** (`vMAJOR.MINOR.PATCH`). A day with only fixes, text corrections or checks raises the last number; a day that adds something new raises the middle number. Add each new version to the **Versions** sheet.
+- **Excel files can't be merged.** Pull first, close the file before you pull or push, and let only one person edit it at a time.
 
-Types: `NEW`, `ADD`, `CHANGE`, `FIX`, `REMOVE`, `SECURITY`. Update the README, and this wiki, when a feature changes.
+Types: `NEW`, `ADD`, `CHANGE`, `FIX`, `REMOVE`, `SECURITY`, `TEXT` (Bible or hymn text), `CHECK` (text checked), `NOTE`. Update the README, and this wiki, when a feature changes.
 
 ## Bible and hymn corrections
 
